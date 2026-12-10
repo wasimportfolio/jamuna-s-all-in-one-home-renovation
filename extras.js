@@ -17,9 +17,9 @@ const FBI='<svg viewBox="0 0 24 24" width="24" height="24" fill="#fff"><path d="
 const TA={
 'About':'எங்களைப் பற்றி','Location':'இருப்பிடம்','Contact':'தொடர்பு','Services':'சேவைகள்','Gallery':'கேலரி','Reviews':'மதிப்புரைகள்','Call 8682929419':'அழைக்க 8682929419',
 'One team for every corner of your':'உங்கள் வீட்டின் ஒவ்வொரு மூலைக்கும் ஒரே','home.':'குழு.',
-'Painting, electrical, plumbing, tiles, interiors, modular kitchens and false ceilings. One call, one quote, one team that finishes the job.':'பெயிண்டிங், எலக்ட்ரிக்கல், பிளம்பிங், டைல்ஸ், இன்டீரியர், மாடுலர் கிச்சன், ஃபால்ஸ் சீலிங் அனைத்தும் ஒரே இடத்தில். ஒரு அழைப்பு, ஒரு விலைப்புள்ளி, வேலையை முடிக்கும் ஒரே குழு.',
+'Painting, electrical, plumbing, tiles, interiors, modular kitchens and fall ceilings. One call, one quote, one team that finishes the job.':'பெயிண்டிங், எலக்ட்ரிக்கல், பிளம்பிங், டைல்ஸ், இன்டீரியர், மாடுலர் கிச்சன், ஃபால் சீலிங் அனைத்தும் ஒரே இடத்தில். ஒரு அழைப்பு, ஒரு விலைப்புள்ளி, வேலையை முடிக்கும் ஒரே குழு.',
 'We are experts in':'நாங்கள் நிபுணர்கள்:',
-'Painting':'பெயிண்டிங்','Electrical':'எலக்ட்ரிக்கல்','Plumbing':'பிளம்பிங்','Renovation':'புதுப்பித்தல்','Tiles':'டைல்ஸ்','Interior Work':'இன்டீரியர் வேலை','Modular Kitchen':'மாடுலர் கிச்சன்','False Ceiling':'ஃபால்ஸ் சீலிங்',
+'Painting':'பெயிண்டிங்','Electrical':'எலக்ட்ரிக்கல்','Plumbing':'பிளம்பிங்','Renovation':'புதுப்பித்தல்','Tiles':'டைல்ஸ்','Interior Work':'இன்டீரியர் வேலை','Modular Kitchen':'மாடுலர் கிச்சன்','Fall Ceiling':'ஃபால் சீலிங்',
 'Get a free quote':'இலவச விலைப்புள்ளி பெற','Call now':'இப்போதே அழைக்க',
 'Years of experience':'ஆண்டு அனுபவம்','Homes completed':'முடிந்த வீடுகள்','Services, one team':'சேவைகள், ஒரே குழு','Free site visits':'இலவச தள பார்வை',
 'A home project should not need five phone calls':'ஒரு வீட்டு வேலைக்கு ஐந்து போன் அழைப்புகள் தேவையில்லை',
@@ -30,7 +30,7 @@ const TA={
 'Smooth, long-lasting finishes for inside and outside walls.':'உள் மற்றும் வெளிச் சுவர்களுக்கு மென்மையான, நீடித்த பூச்சு.','Interior and exterior':'உட்புறம் மற்றும் வெளிப்புறம்','Putty and waterproofing':'புட்டி மற்றும் வாட்டர்ப்ரூஃபிங்','Texture and wood polish':'டெக்ஸ்சர் மற்றும் மர பாலிஷ்',
 'Safe wiring and fittings done by experienced hands.':'அனுபவமிக்கவர்களால் பாதுகாப்பான வயரிங் மற்றும் பொருத்துதல்.','New wiring and rewiring':'புதிய வயரிங் மற்றும் மறுவயரிங்','Switchboards and lights':'ஸ்விட்ச்போர்டு மற்றும் விளக்குகள்','Fan, AC and fault repairs':'ஃபேன், ஏசி மற்றும் பழுது சரிசெய்தல்',
 'Leaks fixed properly, new fittings installed cleanly.':'கசிவுகள் முறையாக சரிசெய்யப்பட்டு, புதிய பொருத்துதல்கள் நேர்த்தியாக நிறுவப்படும்.','Leak and seepage repair':'கசிவு மற்றும் ஈரப்பதம் பழுது','Bathroom and kitchen fittings':'குளியலறை மற்றும் சமையலறை பொருத்துதல்','Pipelines and tanks':'குழாய்கள் மற்றும் டேங்குகள்',
-'From a single room refresh to a complete home makeover.':'ஒரு அறை புதுப்பிப்பு முதல் முழு வீட்டின் மாற்றம் வரை.','Room and kitchen remodel':'அறை மற்றும் சமையலறை மறுவடிவமைப்பு','False ceiling and carpentry':'ஃபால்ஸ் சீலிங் மற்றும் தச்சு வேலை','Repairs and finishing':'பழுது மற்றும் இறுதி வேலை',
+'From a single room refresh to a complete home makeover.':'ஒரு அறை புதுப்பிப்பு முதல் முழு வீட்டின் மாற்றம் வரை.','Room and kitchen remodel':'அறை மற்றும் சமையலறை மறுவடிவமைப்பு','Fall ceiling and carpentry':'ஃபால் சீலிங் மற்றும் தச்சு வேலை','Repairs and finishing':'பழுது மற்றும் இறுதி வேலை',
 'Level, clean tile work with tight joints that last.':'சமமான, சுத்தமான, நீடித்த டைல்ஸ் வேலை.','Floor and wall tiles':'தரை மற்றும் சுவர் டைல்ஸ்','Granite and marble':'கிரானைட் மற்றும் மார்பிள்','Bathroom and kitchen tiling':'குளியலறை மற்றும் சமையலறை டைலிங்',
 'Complete home interiors, designed and built to your budget.':'உங்கள் பட்ஜெட்டுக்கு ஏற்ப வடிவமைத்து அமைக்கப்படும் முழு வீட்டு இன்டீரியர்.','TV units and wardrobes':'டிவி யூனிட் மற்றும் அலமாரிகள்','Wooden paneling and furniture':'மர பேனலிங் மற்றும் மரச்சாமான்கள்','Wall decor and lighting':'சுவர் அலங்காரம் மற்றும் விளக்குகள்',
 'Smart, durable kitchens built around the way you cook.':'நீங்கள் சமைக்கும் முறைக்கு ஏற்ப அமைக்கப்படும் நவீன, உறுதியான சமையலறைகள்.','L-shape, U-shape and island layouts':'L, U வடிவம் மற்றும் ஐலேண்ட் அமைப்புகள்','Soft-close cabinets and tall units':'சாஃப்ட்-க்ளோஸ் கேபினெட் மற்றும் டால் யூனிட்','Countertop, chimney and hob fitting':'கவுண்டர்டாப், சிம்னி, ஹாப் பொருத்துதல்',
@@ -44,17 +44,17 @@ const TA={
 'Common questions':'அடிக்கடி கேட்கப்படும் கேள்விகள்',
 'Is the site visit really free?':'தள பார்வை உண்மையிலேயே இலவசமா?','Yes. We visit, take measurements and give you a quote at no charge.':'ஆம். நாங்கள் வந்து அளவெடுத்து கட்டணமின்றி விலைப்புள்ளி தருவோம்.',
 'Can you handle several works in one go?':'பல வேலைகளை ஒரே நேரத்தில் செய்ய முடியுமா?','Yes. Painting, tiles, plumbing and electrical can be planned together so the work finishes sooner.':'ஆம். பெயிண்டிங், டைல்ஸ், பிளம்பிங், எலக்ட்ரிக்கல் ஒன்றாகத் திட்டமிடப்படுவதால் வேலை விரைவாக முடியும்.',
-'Do you do complete interiors and modular kitchens?':'முழு இன்டீரியர் மற்றும் மாடுலர் கிச்சன் செய்வீர்களா?','Yes. We design, build and install interior work, modular kitchens and false ceilings along with painting, electrical and plumbing, so one team handles everything.':'ஆம். இன்டீரியர், மாடுலர் கிச்சன், ஃபால்ஸ் சீலிங்குடன் பெயிண்டிங், எலக்ட்ரிக்கல், பிளம்பிங்கையும் வடிவமைத்து அமைக்கிறோம்; எல்லாவற்றையும் ஒரே குழு பார்த்துக்கொள்ளும்.',
+'Do you do complete interiors and modular kitchens?':'முழு இன்டீரியர் மற்றும் மாடுலர் கிச்சன் செய்வீர்களா?','Yes. We design, build and install interior work, modular kitchens and fall ceilings along with painting, electrical and plumbing, so one team handles everything.':'ஆம். இன்டீரியர், மாடுலர் கிச்சன், ஃபால் சீலிங்குடன் பெயிண்டிங், எலக்ட்ரிக்கல், பிளம்பிங்கையும் வடிவமைத்து அமைக்கிறோம்; எல்லாவற்றையும் ஒரே குழு பார்த்துக்கொள்ளும்.',
 'Which areas do you serve?':'எந்தெந்த பகுதிகளில் சேவை செய்கிறீர்கள்?','Call us with your location and we will confirm.':'உங்கள் இடத்தைச் சொல்லி அழையுங்கள், உறுதிசெய்வோம்.',
 'How do I get a quote?':'விலைப்புள்ளி எப்படிப் பெறுவது?','Fill the form below or call 8682929419. We reply the same day.':'கீழே உள்ள படிவத்தை நிரப்பவும் அல்லது 8682929419 அழைக்கவும். அதே நாளில் பதிலளிப்போம்.',
 'Tell us what needs fixing':'என்ன சரிசெய்ய வேண்டும் என்று சொல்லுங்கள்','Send the details and we will reply on WhatsApp with a time for the site visit.':'விவரங்களை அனுப்புங்கள், தள பார்வைக்கான நேரத்தை வாட்ஸ்அப்பில் தெரிவிப்போம்.','Call anytime during working hours':'வேலை நேரத்தில் எப்போது வேண்டுமானாலும் அழையுங்கள்',
 'Your name':'உங்கள் பெயர்','Phone number':'தொலைபேசி எண்','Service needed':'தேவையான சேவை','Details':'விவரங்கள்','Area, room size, what needs to be done':'இடம், அறை அளவு, செய்ய வேண்டிய வேலை','More than one':'ஒன்றுக்கு மேற்பட்டவை','Send on WhatsApp':'வாட்ஸ்அப்பில் அனுப்பு',
-'Jamuna’s All In One Home Renovation. Painting · Electrical · Plumbing · Renovation · Tiles · Interior Work · Modular Kitchen · False Ceiling':'ஜமுனாஸ் ஆல் இன் ஒன் ஹோம் ரெனோவேஷன். பெயிண்டிங் · எலக்ட்ரிக்கல் · பிளம்பிங் · புதுப்பித்தல் · டைல்ஸ் · இன்டீரியர் · மாடுலர் கிச்சன் · ஃபால்ஸ் சீலிங்',
+'Jamuna’s All In One Home Renovation. Painting · Electrical · Plumbing · Renovation · Tiles · Interior Work · Modular Kitchen · Fall Ceiling':'ஜமுனாஸ் ஆல் இன் ஒன் ஹோம் ரெனோவேஷன். பெயிண்டிங் · எலக்ட்ரிக்கல் · பிளம்பிங் · புதுப்பித்தல் · டைல்ஸ் · இன்டீரியர் · மாடுலர் கிச்சன் · ஃபால் சீலிங்',
 /* new sections */
 'Instagram':'இன்ஸ்டாகிராம்','Facebook':'பேஸ்புக்',
 'Follow us on Instagram':'இன்ஸ்டாகிராமில் எங்களைப் பின்தொடருங்கள்','Daily project updates, finished rooms and behind-the-scenes from our sites.':'தினசரி வேலை அப்டேட்கள், முடிந்த அறைகள் மற்றும் எங்கள் தளங்களின் திரைக்குப் பின் காட்சிகள்.','Follow':'பின்தொடர்','Like us on Facebook':'பேஸ்புக்கில் லைக் செய்யுங்கள்','View on Instagram':'இன்ஸ்டாகிராமில் பார்க்க',
 'Visit us':'எங்களைச் சந்தியுங்கள்','Find us on the map':'வரைபடத்தில் எங்களைக் கண்டுபிடியுங்கள்','Tap the map to explore, or open directions on your phone.':'வரைபடத்தைத் தொட்டு பாருங்கள், அல்லது உங்கள் போனில் வழிகாட்டுதலைத் திறக்கவும்.','Get directions':'வழி காட்டு',
-'TITLE':'ஜமுனாஸ் ஆல் இன் ஒன் ஹோம் ரெனோவேஷன் | பெயிண்டிங், இன்டீரியர், மாடுலர் கிச்சன், ஃபால்ஸ் சீலிங்'
+'TITLE':'ஜமுனாஸ் ஆல் இன் ஒன் ஹோம் ரெனோவேஷன் | பெயிண்டிங், இன்டீரியர், மாடுலர் கிச்சன், ஃபால் சீலிங்'
 };
 
 /* ---------- styles ---------- */
