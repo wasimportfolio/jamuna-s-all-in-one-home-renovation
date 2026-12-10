@@ -5,7 +5,7 @@ const CFG={
  IG_URL:'https://www.instagram.com/jamunas_home_renovations',
  IG_HANDLE:'@jamunas_home_renovations',
  FB_URL:'https://www.facebook.com/share/19pwhegTBh/',
- MAP_QUERY:'13.0547493,80.2039025'
+ MAP_QUERY:'12.9678734,80.1892121'
 };
 /* ============================= */
 const g=id=>document.getElementById(id);
